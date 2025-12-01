@@ -1,0 +1,1249 @@
+
+ Ansys Mechanical Enterprise Academic Student      
+
+
+ *------------------------------------------------------------------*
+ |                                                                  |
+ |   W E L C O M E   T O   T H E   A N S Y S (R)  P R O G R A M     |
+ |                                                                  |
+ *------------------------------------------------------------------*
+
+
+
+
+ ***************************************************************
+ *         ANSYS MAPDL 2025 R2          LEGAL NOTICES          *
+ ***************************************************************
+ *                                                             *
+ * Copyright 1971-2025 Ansys, Inc.  All rights reserved.       *
+ * Unauthorized use, distribution or duplication is            *
+ * prohibited.                                                 *
+ *                                                             *
+ * Ansys is a registered trademark of Ansys, Inc. or its       *
+ * subsidiaries in the United States or other countries.       *
+ * See the Ansys, Inc. online documentation or the Ansys, Inc. *
+ * documentation CD or online help for the complete Legal      *
+ * Notice.                                                     *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * THIS ANSYS SOFTWARE PRODUCT AND PROGRAM DOCUMENTATION       *
+ * INCLUDE TRADE SECRETS AND CONFIDENTIAL AND PROPRIETARY      *
+ * PRODUCTS OF ANSYS, INC., ITS SUBSIDIARIES, OR LICENSORS.    *
+ * The software products and documentation are furnished by    *
+ * Ansys, Inc. or its subsidiaries under a software license    *
+ * agreement that contains provisions concerning               *
+ * non-disclosure, copying, length and nature of use,          *
+ * compliance with exporting laws, warranties, disclaimers,    *
+ * limitations of liability, and remedies, and other           *
+ * provisions.  The software products and documentation may be *
+ * used, disclosed, transferred, or copied only in accordance  *
+ * with the terms and conditions of that software license      *
+ * agreement.                                                  *
+ *                                                             *
+ * Ansys, Inc. is a UL registered                              *
+ * ISO 9001:2015 company.                                      *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * This product is subject to U.S. laws governing export and   *
+ * re-export.                                                  *
+ *                                                             *
+ * For U.S. Government users, except as specifically granted   *
+ * by the Ansys, Inc. software license agreement, the use,     *
+ * duplication, or disclosure by the United States Government  *
+ * is subject to restrictions stated in the Ansys, Inc.        *
+ * software license agreement and FAR 12.212 (for non-DOD      *
+ * licenses).                                                  *
+ *                                                             *
+ ***************************************************************
+
+ 2025 R2 
+     
+ Point Releases and Patches installed:   
+     
+ Discovery 2025 R2   
+ Core WB Files 2025 R2   
+ optiSLang 2025 R2   
+ CFX (includes CFD-Post) 2025 R2 
+ Chemkin 2025 R2 
+ EnSight 2025 R2 
+ FENSAP-ICE 2025 R2  
+ Fluent (includes CFD-Post) 2025 R2  
+ Polyflow (includes CFD-Post) 2025 R2
+ Forte (includes EnSight) 2025 R2
+ Rocky 2025 R2   
+ TurboGrid 2025 R2   
+ ACIS Geometry Interface 2025 R2 
+ AutoCAD Geometry Interface 2025 R2  
+ Catia, Version 4 Geometry Interface 2025 R2 
+ Catia, Version 5 Geometry Interface 2025 R2 
+ Catia, Version 6 Geometry Interface 2025 R2 
+ Creo Elements/Direct Modeling Geometry Interface 2025 R2
+ Creo Parametric Geometry Interface 2025 R2  
+ Inventor Geometry Interface 2025 R2 
+ JTOpen Geometry Interface 2025 R2   
+ NX Geometry Interface 2025 R2   
+ Parasolid Geometry Interface  2025 R2   
+ Solid Edge Geometry Interface 2025 R2   
+ SOLIDWORKS Geometry Interface 2025 R2   
+ Speos 2025 R2   
+ SpaceClaim 2025 R2  
+ Speos RPC 2025 R2   
+ Zemax OpticStudio 2025 R2   
+ Dynamic Reporting 2025 R2   
+ Aqwa 2025 R2
+ Autodyn 2025 R2 
+ Material Calibration App 2025 R2
+ Mechanical Products 2025 R2 
+ Motion 2025 R2  
+ Academic Student 2025 R2
+
+
+          *****  MAPDL COMMAND LINE ARGUMENTS  *****
+  BATCH MODE REQUESTED (-b)    = NOLIST
+  INPUT FILE COPY MODE (-c)    = COPY
+  DISTRIBUTED MEMORY PARALLEL REQUESTED
+       4 PARALLEL PROCESSES REQUESTED WITH SINGLE THREAD PER PROCESS
+    TOTAL OF     4 CORES REQUESTED
+  INPUT FILE NAME              = C:\Users\aurel\Downloads\test aileron\_ProjectScratch\Scr29E1\dummy.dat
+  OUTPUT FILE NAME             = C:\Users\aurel\Downloads\test aileron\_ProjectScratch\Scr29E1\solve.out
+  START-UP FILE MODE           = NOREAD
+  STOP FILE MODE               = NOREAD
+
+ RELEASE= 2025 R2              BUILD= 25.2      UP20250519   VERSION=WINDOWS x64 
+ CURRENT JOBNAME=file0  22:31:45  DEC 01, 2025 CP=      0.078
+
+
+ PARAMETER _DS_PROGRESS =     999.0000000    
+
+ /INPUT FILE= ds.dat  LINE=       0
+
+
+
+ *** NOTE ***                            CP =       0.188   TIME= 22:31:45
+ The /CONFIG,NOELDB command is not valid in a distributed memory         
+ parallel solution.  Command is ignored.                                 
+
+ *GET  _WALLSTRT  FROM  ACTI  ITEM=TIME WALL  VALUE=  22.5291667    
+ *********** Resuming The ANSYS db File from Modal Solution ***********
+
+ RESUME ANSYS DATA FROM FILE NAME=file.db                                                                                                                                                                                                                                                             
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = test aileron--Modale (A5)                                             
+ ANALYSIS TYPE =  MODAL                
+         4 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             4
+     12772 ELEMENTS DEFINED      MAX ELEMENT NUMBER =           18492
+     22189 NODES DEFINED         MAX NODE NUMBER =              22189
+         2 MATERIALS DEFINED     MAX MATERIAL NUMBER =              2
+         2 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            4
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =        189
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+ CURRENT LOAD CASE =      0 OF      0
+ LOAD SET   =       1
+ SUBSTEP    =       6
+ TIME/FREQ  =    0.0000    
+
+ INITIAL JOBNAME = file
+ CURRENT JOBNAME = file
+
+ SET PARAMETER DIMENSIONS ON  _WB_PROJECTSCRATCH_DIR_HARMONIC
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_PROJECTSCRATCH_DIR_HARMONIC(1) = C:\Users\aurel\Downloads\test aileron\_ProjectScratch\Scr29E1\
+
+ SET PARAMETER DIMENSIONS ON  _WB_SOLVERFILES_DIR_HARMONIC
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_SOLVERFILES_DIR_HARMONIC(1) = C:\Users\aurel\Downloads\test aileron\test aileron_files\dp0\SYS-1\MECH\
+
+ SET PARAMETER DIMENSIONS ON  _WB_USERFILES_DIR_HARMONIC
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_USERFILES_DIR_HARMONIC(1) = C:\Users\aurel\Downloads\test aileron\test aileron_files\user_files\
+
+ TITLE= 
+ test aileron--R_ponse harmonique (B5)                                         
+
+  ACT Extensions:
+      LSDYNA, 2025.2
+      5f463412-bd3e-484b-87e7-cbc0a665e474, wbex
+ /COM,     ANSYSMotion, 2025.2
+      20180725-3f81-49eb-9f31-41364844c769, wbex
+  
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:31:45  DEC 01, 2025 CP=      0.219
+
+ test aileron--R_ponse harmonique (B5)                                         
+
+
+
+          ***** MAPDL ANALYSIS DEFINITION (PREP7) *****
+ *********** Defining Loadings ***********
+ *********** Define Force Without Surface Effect Elements "Force" ***********
+
+
+ ***** ROUTINE COMPLETED *****  CP =         0.219
+
+
+ *********** Performing Modal Re-start ***********
+
+ PRINTOUT RESUMED BY /GOP
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+
+ PERFORM A MODAL ANALYSIS
+  THIS WILL BE A MODE REUSE FOR MODAL ANALYSIS
+
+
+ MODE ANALYSIS MULTIPLE LOAD STEP IS ON
+
+ THERMAL STRAINS ARE NOT INCLUDED IN THE LOAD VECTOR.
+
+
+ EXPAND ALL EXTRACTED MODES
+  CALCULATE ELEMENT RESULTS AND NODAL DOF SOLUTION
+  USE SUPERPOSITION OF THE MODES IN ANY DOWNSTREAM MODE SUPERPOSITION EXPANSION PASS
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ DELETE ALL SPECIFIED NODAL LOADS FROM NODE         1 TO     22189 BY       1
+
+ NUMBER OF NODAL LOADS DELETED=       0
+
+ ACEL=    0.0000      0.0000      0.0000    
+ *********** Setting and Solving Each Load Step ***********
+
+ SPECIFIED CONTROL SET FOR SURFACE LOAD PRES
+  KCS   LCOMP   ESYS  KTaper  KUse  KArea  KProj
+    1      1     12      0      0      1      0
+
+ SPECIFIED SURFACE LOAD PRES FOR ALL PICKED ELEMENTS  LKEY =  1   KVAL = 1
+     VALUES =     1.0000         1.0000         1.0000         1.0000    
+
+ SPECIFIED SURFACE LOAD PRES FOR ALL PICKED ELEMENTS  LKEY =  2   KVAL = 1
+     VALUES =     1.0000         1.0000         1.0000         1.0000    
+
+ SPECIFIED SURFACE LOAD PRES FOR ALL PICKED ELEMENTS  LKEY =  3   KVAL = 1
+     VALUES =     1.0000         1.0000         1.0000         1.0000    
+
+ SPECIFIED SURFACE LOAD PRES FOR ALL PICKED ELEMENTS  LKEY =  4   KVAL = 1
+     VALUES =     1.0000         1.0000         1.0000         1.0000    
+
+ ALL SELECT   FOR ITEM=NODE COMPONENT=    
+  IN RANGE         1 TO      22189 STEP          1
+
+      22189  NODES (OF      22189  DEFINED) SELECTED BY NSEL  COMMAND.
+
+ ALL SELECT   FOR ITEM=ELEM COMPONENT=    
+  IN RANGE         1 TO      18492 STEP          1
+
+      12772  ELEMENTS (OF      12772  DEFINED) SELECTED BY  ESEL  COMMAND.
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** WARNING ***                         CP =       0.406   TIME= 22:31:45
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** NOTE ***                            CP =       0.453   TIME= 22:31:45
+ The model data was checked and warning messages were found.             
+  Please review output or errors file ( C:\Users\aurel\Downloads\test    
+ aileron\_ProjectScratch\Scr29E1\file0.err ) for these warning           
+ messages.                                                               
+
+ *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
+      --- GIVE SUGGESTIONS AND RESET THE KEY OPTIONS ---
+
+ ELEMENT TYPE         1 IS SOLID187. IT IS NOT ASSOCIATED WITH FULLY INCOMPRESSIBLE
+ HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE AND NO RESETTING IS NEEDED.
+
+ ELEMENT TYPE         2 IS SOLID187. IT IS NOT ASSOCIATED WITH FULLY INCOMPRESSIBLE
+ HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE AND NO RESETTING IS NEEDED.
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:31:45  DEC 01, 2025 CP=      0.453
+
+ test aileron--R_ponse harmonique (B5)                                         
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .3-D                  
+   DEGREES OF FREEDOM. . . . . . UX   UY   UZ  
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .MODAL                
+      RESTART. . . . . . . . . . . . . . . . . . .YES
+
+ *** NOTE ***                            CP =       0.453   TIME= 22:31:45
+ The conditions for direct assembly have been met.  No .emat or .erot    
+ files will be produced.                                                 
+
+ *** NOTE ***                            CP =       0.578   TIME= 22:31:45
+ Smoothing on certain target nodes (e.g.3944) for pair ID 3 may have     
+ accuracy issue.  Please verify element normal of connected target       
+ elements (e.g.18288 & 18396).                                           
+
+ *** NOTE ***                            CP =       0.828   TIME= 22:31:45
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 3 and contact element type 3 has been set up.  The         
+ companion pair has real constant set ID 4.  Both pairs should have the  
+ same behavior.                                                          
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            CP =       0.828   TIME= 22:31:45
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ *WARNING*: Smoothing on certain contact/target nodes (for example 3944) 
+ may have an accuracy issue.  You may switch contact and target          
+ surfaces, or split the current pair into multiple pairs, or use Gauss   
+ detection.                                                              
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length               0.76165E-02
+ Average contact pair depth                   0.58918E-02
+ Average target surface length                0.63060E-02
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                 0.14729E-02
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            CP =       0.828   TIME= 22:31:45
+ Min.  Initial gap 1.983717544E-04 was detected between contact element  
+ 18040 and target element 18460.                                         
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.807801643E-04 has been detected between contact   
+ element 17928 and target element 18393.                                 
+ ****************************************
+  
+
+ *** NOTE ***                            CP =       0.828   TIME= 22:31:45
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 4 and contact element type 3 has been set up.  The         
+ companion pair has real constant set ID 3.  Both pairs should have the  
+ same behavior.                                                          
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            CP =       0.828   TIME= 22:31:45
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ *WARNING*: Smoothing on certain contact/target nodes (for example 47)   
+ may have an accuracy issue.  You may switch contact and target          
+ surfaces, or split the current pair into multiple pairs, or use Gauss   
+ detection.                                                              
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length               0.65755E-02
+ Average contact pair depth                   0.46039E-02
+ Average target surface length                0.72609E-02
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                 0.11510E-02
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            CP =       0.828   TIME= 22:31:45
+ Min.  Initial gap 1.963168834E-04 was detected between contact element  
+ 18258 and target element 17882.                                         
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.848955771E-04 has been detected between contact   
+ element 18266 and target element 17918.                                 
+ ****************************************
+  
+  
+  
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     1
+   THERMAL STRAINS INCLUDED IN THE LOAD VECTOR . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      EANG        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      RSOL        ALL               
+      CONT        ALL               
+
+
+
+                         ***********  PRECISE MASS SUMMARY  ***********
+
+   TOTAL RIGID BODY MASS MATRIX ABOUT ORIGIN
+               Translational mass               |   Coupled translational/rotational mass
+        0.41131        0.0000        0.0000     |     0.0000       0.79063E-01   0.23627E-04
+         0.0000       0.41131        0.0000     |   -0.79063E-01    0.0000       0.16322E-01
+         0.0000        0.0000       0.41131     |   -0.23627E-04  -0.16322E-01    0.0000    
+     ------------------------------------------ | ------------------------------------------
+                                                |         Rotational mass (inertia)
+                                                |    0.17666E-01   0.10817E-05  -0.30678E-02
+                                                |    0.10817E-05   0.19314E-01   0.28938E-05
+                                                |   -0.30678E-02   0.28938E-05   0.16535E-02
+
+   TOTAL MASS = 0.41131    
+     The mass principal axes coincide with the global Cartesian axes
+
+   CENTER OF MASS (X,Y,Z)=   0.39682E-01  -0.57444E-04   0.19222    
+
+   TOTAL INERTIA ABOUT CENTER OF MASS
+        0.24685E-02   0.14407E-06   0.69581E-04
+        0.14407E-06   0.34683E-02  -0.16479E-05
+        0.69581E-04  -0.16479E-05   0.10059E-02
+
+   PRINCIPAL INERTIAS =   0.24718E-02   0.34683E-02   0.10026E-02
+   ORIENTATION VECTORS OF THE INERTIA PRINCIPAL AXES IN GLOBAL CARTESIAN
+     ( 0.999,-0.000, 0.047) ( 0.000, 1.000,-0.001) (-0.047, 0.001, 0.999) 
+
+
+  *** MASS SUMMARY BY ELEMENT TYPE ***
+
+  TYPE      MASS
+     1  0.342525    
+     2  0.687864E-01
+
+ Range of element maximum matrix coefficients in global coordinates
+ Maximum = 1.683674348E+09 at element 11941.                             
+ Minimum = 499972.66 at element 6449.                                    
+
+   *** ELEMENT MATRIX FORMULATION TIMES
+     TYPE    NUMBER   ENAME      TOTAL CP  AVE CP
+
+        1      1902  SOLID187      0.031   0.000016
+        2     10150  SOLID187      0.359   0.000035
+        3       360  CONTA174      0.000   0.000000
+        4       360  TARGE170      0.000   0.000000
+ Time at end of element matrix formulation CP = 1.875.                   
+
+
+ *** MAPDL BINARY FILE STATISTICS
+  BUFFER SIZE USED= 16384
+        1.062 MB WRITTEN ON ELEMENT SAVED DATA FILE: file0.esav
+       13.688 MB WRITTEN ON ASSEMBLED MATRIX FILE: file0.full
+        1.000 MB WRITTEN ON MODAL MATRIX FILE: file0.mode
+        1.188 MB WRITTEN ON RESULTS FILE: file0.rst
+ **********************
+ *************** Write FE CONNECTORS *********
+
+ WRITE OUT CONSTRAINT EQUATIONS TO FILE= file.ce                                                                                                                                                                                                                                                             
+
+ *****  MAPDL FINI     COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:31:46  DEC 01, 2025 CP=      2.141
+
+ test aileron--R_ponse harmonique (B5)                                         
+
+
+
+
+   *** ELEMENT RESULT CALCULATION TIMES
+     TYPE    NUMBER   ENAME      TOTAL CP  AVE CP
+
+        1      1902  SOLID187      0.031   0.000016
+        2     10150  SOLID187      0.422   0.000042
+
+   *** NODAL LOAD CALCULATION TIMES
+     TYPE    NUMBER   ENAME      TOTAL CP  AVE CP
+
+        1      1902  SOLID187      0.000   0.000000
+        2     10150  SOLID187      0.000   0.000000
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:31:46  DEC 01, 2025 CP=      3.156
+
+ test aileron--R_ponse harmonique (B5)                                         
+
+
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****  X  DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     8.24665       0.12126      -0.95695E-02    0.017136    0.915750E-04    0.284788E-03    0.222641E-03
+     2     43.7914       0.22836E-01  -0.23046E-01    0.041269    0.531126E-03    0.193653E-02    0.129130E-02
+     3     121.296       0.82443E-02  -0.95149E-01    0.170383    0.905338E-02    0.300915E-01    0.220110E-01
+     4     147.434       0.67827E-02   0.55844        1.000000    0.311858        0.999935        0.758204    
+     5     289.218       0.34576E-02   0.43640E-02    0.007815    0.190444E-04    0.999994        0.463016E-04
+     6     377.330       0.26502E-02  -0.13563E-02    0.002429    0.183962E-05     1.00000        0.447257E-05
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.321555                        0.781780    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****  Y  DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     8.24665       0.12126       0.58025        1.000000    0.336691        0.845823        0.818579    
+     2     43.7914       0.22836E-01   0.99108E-02    0.017080    0.982234E-04    0.846069        0.238805E-03
+     3     121.296       0.82443E-02   0.22301        0.384335    0.497337E-01    0.971009        0.120915    
+     4     147.434       0.67827E-02   0.49091E-01    0.084603    0.240995E-02    0.977063        0.585917E-02
+     5     289.218       0.34576E-02  -0.33473E-04    0.000058    0.112044E-08    0.977063        0.272406E-08
+     6     377.330       0.26502E-02  -0.95554E-01    0.164676    0.913049E-02     1.00000        0.221985E-01
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.398064                        0.967791    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****  Z  DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     8.24665       0.12126      -0.33638E-02    0.089190    0.113151E-04    0.683883E-02    0.275097E-04
+     2     43.7914       0.22836E-01   0.57954E-03    0.015366    0.335866E-06    0.704183E-02    0.816573E-06
+     3     121.296       0.82443E-02  -0.13806E-01    0.366061    0.190604E-03    0.122243        0.463405E-03
+     4     147.434       0.67827E-02   0.37715E-01    1.000000    0.142241E-02    0.981947        0.345823E-02
+     5     289.218       0.34576E-02   0.45147E-02    0.119706    0.203824E-04    0.994266        0.495547E-04
+     6     377.330       0.26502E-02  -0.30800E-02    0.081667    0.948666E-05     1.00000        0.230644E-04
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.165453E-02                    0.402258E-02
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****ROTX DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     8.24665       0.12126      -0.13265        1.000000    0.175961E-01    0.996217        0.996039    
+     2     43.7914       0.22836E-01  -0.16905E-02    0.012744    0.285780E-05    0.996379        0.161768E-03
+     3     121.296       0.82443E-02  -0.67665E-02    0.051010    0.457852E-04    0.998971        0.259171E-02
+     4     147.434       0.67827E-02  -0.35520E-02    0.026777    0.126166E-04    0.999686        0.714172E-03
+     5     289.218       0.34576E-02  -0.17336E-03    0.001307    0.300538E-07    0.999687        0.170122E-05
+     6     377.330       0.26502E-02   0.23501E-02    0.017716    0.552293E-05     1.00000        0.312629E-03
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.176629E-01                    0.999821    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****ROTY DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     8.24665       0.12126      -0.21917E-02    0.016527    0.480370E-05    0.265007E-03    0.248722E-03
+     2     43.7914       0.22836E-01  -0.47395E-02    0.035738    0.224632E-04    0.150424E-02    0.116308E-02
+     3     121.296       0.82443E-02  -0.22350E-01    0.168527    0.499513E-03    0.290610E-01    0.258634E-01
+     4     147.434       0.67827E-02   0.13262        1.000000    0.175877E-01    0.999328        0.910643    
+     5     289.218       0.34576E-02   0.34475E-02    0.025995    0.118852E-04    0.999983        0.615380E-03
+     6     377.330       0.26502E-02  -0.54958E-03    0.004144    0.302043E-06     1.00000        0.156389E-04
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.181267E-01                    0.938549    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+          ***** PARTICIPATION FACTOR CALCULATION *****ROTZ DIRECTION
+                                                                                  CUMULATIVE     RATIO EFF.MASS
+  MODE   FREQUENCY       PERIOD      PARTIC.FACTOR     RATIO    EFFECTIVE MASS   MASS FRACTION   TO TOTAL MASS
+     1     8.24665       0.12126       0.22042E-01    0.694130    0.485837E-03    0.301559        0.293815    
+     2     43.7914       0.22836E-01   0.31754E-01    1.000000    0.100834E-02    0.927439        0.609807    
+     3     121.296       0.82443E-02   0.90187E-02    0.284013    0.813366E-04    0.977924        0.491892E-01
+     4     147.434       0.67827E-02   0.29459E-02    0.092773    0.867860E-05    0.983311        0.524848E-02
+     5     289.218       0.34576E-02   0.27480E-02    0.086540    0.755172E-05    0.987998        0.456699E-02
+     6     377.330       0.26502E-02  -0.43972E-02    0.138476    0.193356E-04     1.00000        0.116934E-01
+ -----------------------------------------------------------------------------------------------------------------
+   sum                                                            0.161108E-02                    0.974321    
+ -----------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+ *** NOTE ***                            CP =       3.156   TIME= 22:31:46
+ The modes requested are mass normalized (Nrmkey on MODOPT).  However,   
+ the modal masses and kinetic energies below are calculated with unit    
+ normalized modes.                                                       
+
+        ***** MODAL MASSES, KINETIC ENERGIES, AND TRANSLATIONAL EFFECTIVE MASSES SUMMARY *****
+
+                                                                         EFFECTIVE MASS
+  MODE  FREQUENCY   MODAL MASS     KENE      |      X-DIR      RATIO%   Y-DIR      RATIO%   Z-DIR      RATIO% 
+     1   8.247      0.1738       233.3       |    0.9157E-04    0.02  0.3367       81.86  0.1132E-04    0.00
+     2   43.79      0.4570E-01   1730.       |    0.5311E-03    0.13  0.9822E-04    0.02  0.3359E-06    0.00
+     3   121.3      0.1173      0.3407E+05   |    0.9053E-02    2.20  0.4973E-01   12.09  0.1906E-03    0.05
+     4   147.4      0.2040      0.8753E+05   |    0.3119       75.82  0.2410E-02    0.59  0.1422E-02    0.35
+     5   289.2      0.2423E-01  0.4000E+05   |    0.1904E-04    0.00  0.1120E-08    0.00  0.2038E-04    0.00
+     6   377.3      0.3564E-01  0.1002E+06   |    0.1840E-05    0.00  0.9130E-02    2.22  0.9487E-05    0.00
+ --------------------------------------------------------------------------------------------------------------
+   sum                                       |    0.3216       78.18  0.3981       96.78  0.1655E-02    0.40
+ --------------------------------------------------------------------------------------------------------------
+
+
+ *** MAPDL BINARY FILE STATISTICS
+  BUFFER SIZE USED= 16384
+        1.062 MB WRITTEN ON ELEMENT SAVED DATA FILE: file0.esav
+       13.688 MB WRITTEN ON ASSEMBLED MATRIX FILE: file0.full
+        1.000 MB WRITTEN ON MODAL MATRIX FILE: file0.mode
+       10.062 MB WRITTEN ON RESULTS FILE: file0.rst
+
+ FINISH SOLUTION PROCESSING
+
+ RESULTS WRITTEN TO FILE: file.mode
+    TOTAL SIZE =       20.188 MB
+
+ RESULTS WRITTEN TO FILE: file0.mode
+    TOTAL SIZE =        5.500 MB
+
+
+ ***** ROUTINE COMPLETED *****  CP =         3.250
+
+
+ *********** Performing MSUP Harmonic Solve ***********
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+
+ PERFORM A HARMONIC ANALYSIS
+  THIS WILL BE A NEW ANALYSIS
+
+ *** NOTE ***                            CP =       3.250   TIME= 22:31:47
+ Some analysis options have been reset to their defaults.  Please verify 
+ current settings or respecify as required.                              
+
+
+ PERFORM A MODE SUPERPOSITION HARMONIC RESPONSE ANALYSIS
+  USE ALL MODES FROM THE MODAL ANALYSIS TO CALCULATE THE RESPONSE
+  WRITE MODAL COORDINATES TO THE FILE JOBNAME.MCF
+
+ THERMAL STRAINS ARE NOT INCLUDED IN THE LOAD VECTOR.
+
+ PRINT COMPLEX DISPLACEMENTS AS AMPLITUDE AND PHASE ANGLE (IN DEGREES)
+  CLUSTER FREQUENCY SOLUTIONS ABOUT NATURAL FREQUENCIES
+  DO NOT PRINT MODE CONTRIBUTIONS AT EACH FREQUENCY
+
+ STEP BOUNDARY CONDITION KEY= 1
+
+ HARMONIC FREQUENCY RANGE - END=  150.00      BEGIN=  0.0000    
+
+ USE     4 SUBSTEP(S) THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+
+ DELETE ALL SPECIFIED NODAL LOADS FROM NODE         1 TO     22189 BY       1
+
+ NUMBER OF NODAL LOADS DELETED=       0
+
+ DELETE SURFACE LOAD PRES ON SURFACE DEFINED BY ALL SELECTED NODES
+
+ NUMBER OF PRES SURFACE LOADS DELETED=     418
+
+ ACEL=    0.0000      0.0000      0.0000    
+
+ THE SCALE FACTOR OF THE .MODE FILE LOAD VECTOR IN THE POSITION OF      1 IS   0.0000    
+ *********** Scaling Each Load Step for MSUP Solve ***********
+
+ THE SCALE FACTOR OF THE .MODE FILE LOAD VECTOR IN THE POSITION OF      1 IS SET ACCORDING TO TABLE PARAMETER _LOADVARI98Y                                                                                                                                                                                                                                                    
+
+ *** WARNING ***                         CP =       3.281   TIME= 22:31:47
+ To avoid duplication when using the LVSCALE command, delete all loads   
+ unless already deleted.                                                 
+
+ *GET  ANSINTER_  FROM  ACTI  ITEM=INT        VALUE=  0.00000000    
+
+ *IF  ANSINTER_  ( =   0.00000     )  NE  
+      0  ( =   0.00000     )  THEN    
+
+ *ENDIF
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** WARNING ***                         CP =       3.312   TIME= 22:31:47
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** NOTE ***                            CP =       3.312   TIME= 22:31:47
+ The model data was checked and warning messages were found.             
+  Please review output or errors file ( C:\Users\aurel\Downloads\test    
+ aileron\_ProjectScratch\Scr29E1\file0.err ) for these warning           
+ messages.                                                               
+
+ *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
+      --- GIVE SUGGESTIONS AND RESET THE KEY OPTIONS ---
+
+ ELEMENT TYPE         1 IS SOLID187. IT IS NOT ASSOCIATED WITH FULLY INCOMPRESSIBLE
+ HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE AND NO RESETTING IS NEEDED.
+
+ ELEMENT TYPE         2 IS SOLID187. IT IS NOT ASSOCIATED WITH FULLY INCOMPRESSIBLE
+ HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE AND NO RESETTING IS NEEDED.
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:31:47  DEC 01, 2025 CP=      3.312
+
+ test aileron--R_ponse harmonique (B5)                                         
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .3-D                  
+   DEGREES OF FREEDOM. . . . . . UX   UY   UZ  
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .HARMONIC             
+      SOLUTION METHOD. . . . . . . . . . . . . . .MODE SUPERPOSITION
+   OFFSET TEMPERATURE FROM ABSOLUTE ZERO . . . . .  273.15    
+   THERMAL EXPANSION . . . . . . . . . . . . . . .OFF
+   NUMBER OF MODES USED FOR MODE SUPERPOSITION . .ALL
+   WRITE MODAL COORDINATES TO JOBNAME.MCF. . . . .YES
+   COMPLEX DISPLACEMENT PRINT OPTION . . . . . . .AMPLITUDE AND PHASE ANGLE
+   FREQUENCY CLUSTERING. . . . . . . . . . . . . .ON
+   GLOBALLY ASSEMBLED MATRIX . . . . . . . . . . .SYMMETRIC  
+
+ *** NOTE ***                            CP =       3.312   TIME= 22:31:47
+ The conditions for direct assembly have been met.  No .emat or .erot    
+ files will be produced.                                                 
+
+ *** NOTE ***                            CP =       3.438   TIME= 22:31:47
+ Smoothing on certain target nodes (e.g.3944) for pair ID 3 may have     
+ accuracy issue.  Please verify element normal of connected target       
+ elements (e.g.18288 & 18396).                                           
+
+ *** NOTE ***                            CP =       3.750   TIME= 22:31:47
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 3 and contact element type 3 has been set up.  The         
+ companion pair has real constant set ID 4.  Both pairs should have the  
+ same behavior.                                                          
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            CP =       3.750   TIME= 22:31:47
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ *WARNING*: Smoothing on certain contact/target nodes (for example 3944) 
+ may have an accuracy issue.  You may switch contact and target          
+ surfaces, or split the current pair into multiple pairs, or use Gauss   
+ detection.                                                              
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length               0.76165E-02
+ Average contact pair depth                   0.58918E-02
+ Average target surface length                0.63060E-02
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                 0.14729E-02
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            CP =       3.750   TIME= 22:31:47
+ Min.  Initial gap 1.983717544E-04 was detected between contact element  
+ 18040 and target element 18460.                                         
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.807801643E-04 has been detected between contact   
+ element 17928 and target element 18393.                                 
+ ****************************************
+  
+
+ *** NOTE ***                            CP =       3.750   TIME= 22:31:47
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 4 and contact element type 3 has been set up.  The         
+ companion pair has real constant set ID 3.  Both pairs should have the  
+ same behavior.                                                          
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            CP =       3.750   TIME= 22:31:47
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ *WARNING*: Smoothing on certain contact/target nodes (for example 47)   
+ may have an accuracy issue.  You may switch contact and target          
+ surfaces, or split the current pair into multiple pairs, or use Gauss   
+ detection.                                                              
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length               0.65755E-02
+ Average contact pair depth                   0.46039E-02
+ Average target surface length                0.72609E-02
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                 0.11510E-02
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            CP =       3.750   TIME= 22:31:47
+ Min.  Initial gap 1.963168834E-04 was detected between contact element  
+ 18258 and target element 17882.                                         
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.848955771E-04 has been detected between contact   
+ element 18266 and target element 17918.                                 
+ ****************************************
+  
+  
+  
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     1
+   FREQUENCY RANGE . . . . . . . . . . . . . . . .  0.0000     TO   150.00    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     4
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .   YES
+   SCALE FACTOR OF LOAD VECTOR      1 . . . . . . . ._LOADVARI98Y                                                                                                                                                                                                                                                    
+   REDUCED DISPLACEMENT PRINTOUT FREQUENCY . . . .     0
+   REDUCED DISPLACEMENT FILE WRITE FREQUENCY . . .     1
+
+ Time at start of mode superposition harmonic analysis CP= 4.375.        
+
+
+ FREQUENCIES USED FOR HARMONIC RESPONSE
+
+     1   8.24665    
+     2   43.7914    
+     3   121.296    
+     4   147.434    
+     5   289.218    
+     6   377.330    
+ Time at start of frequencies CP= 4.375.                                 
+
+ *** WARNING ***                         CP =       4.375   TIME= 22:31:47
+ When using harmonic response analysis with the cluster option, zero     
+ damping will give unpredictable magnitudes of results at the natural    
+ frequencies.                                                            
+
+ *** WARNING ***                         CP =       4.500   TIME= 22:31:47
+ When using harmonic response analysis with the cluster option, zero     
+ damping will give unpredictable magnitudes of results at the natural    
+ frequencies.                                                            
+
+ *** WARNING ***                         CP =       4.500   TIME= 22:31:47
+ When using harmonic response analysis with the cluster option, zero     
+ damping will give unpredictable magnitudes of results at the natural    
+ frequencies.                                                            
+
+ *** WARNING ***                         CP =       4.500   TIME= 22:31:47
+ When using harmonic response analysis with the cluster option, zero     
+ damping will give unpredictable magnitudes of results at the natural    
+ frequencies.                                                            
+
+
+ *** MAPDL BINARY FILE STATISTICS
+  BUFFER SIZE USED= 16384
+        0.312 MB WRITTEN ON REDUCED COMPLEX DISPLACEMENT FILE: file0.rfrq
+
+ FINISH SOLUTION PROCESSING
+
+
+ ***** ROUTINE COMPLETED *****  CP =         4.625
+
+
+
+ *GET  _WALLASOL  FROM  ACTI  ITEM=TIME WALL  VALUE=  22.5297222    
+
+ PRINTOUT RESUMED BY /GOP
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+
+ PERFORM AN EXPANSION PASS
+
+
+ USE 0 (REAL) AND 90 (IMAGINARY) DEGREES FOR PHASE ANGLES FOR EXPANSION PASS
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+
+ EXPAND ALL SOLUTIONS
+  CALCULATE ELEMENT RESULTS AS WELL AS THE NODAL DOF SOLUTION
+
+ *GET  ANSINTER_  FROM  ACTI  ITEM=INT        VALUE=  0.00000000    
+
+ *IF  ANSINTER_  ( =   0.00000     )  NE  
+      0  ( =   0.00000     )  THEN    
+
+ *ENDIF
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
+      --- GIVE SUGGESTIONS AND RESET THE KEY OPTIONS ---
+
+ ELEMENT TYPE         1 IS SOLID187. IT IS NOT ASSOCIATED WITH FULLY INCOMPRESSIBLE
+ HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE AND NO RESETTING IS NEEDED.
+
+ ELEMENT TYPE         2 IS SOLID187. IT IS NOT ASSOCIATED WITH FULLY INCOMPRESSIBLE
+ HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE AND NO RESETTING IS NEEDED.
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:31:47  DEC 01, 2025 CP=      4.719
+
+ test aileron--R_ponse harmonique (B5)                                         
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .3-D                  
+   DEGREES OF FREEDOM. . . . . . UX   UY   UZ  
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .HARMONIC             
+      SOLUTION METHOD. . . . . . . . . . . . . . .MODE SUPERPOSITION
+      EXPANSION PASS . . . . . . . . . . . . . . .ON
+   OFFSET TEMPERATURE FROM ABSOLUTE ZERO . . . . .  273.15    
+   THERMAL EXPANSION . . . . . . . . . . . . . . .OFF
+
+ *** NOTE ***                            CP =       4.719   TIME= 22:31:47
+ The conditions for direct assembly have been met.  No .emat or .erot    
+ files will be produced.                                                 
+
+ *** NOTE ***                            CP =       4.781   TIME= 22:31:47
+ Smoothing on certain target nodes (e.g.3944) for pair ID 3 may have     
+ accuracy issue.  Please verify element normal of connected target       
+ elements (e.g.18288 & 18396).                                           
+
+ *** NOTE ***                            CP =       5.094   TIME= 22:31:47
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 3 and contact element type 3 has been set up.  The         
+ companion pair has real constant set ID 4.  Both pairs should have the  
+ same behavior.                                                          
+ MAPDL will deactivate the current pair and keep its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            CP =       5.094   TIME= 22:31:47
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ *WARNING*: Smoothing on certain contact/target nodes (for example 3944) 
+ may have an accuracy issue.  You may switch contact and target          
+ surfaces, or split the current pair into multiple pairs, or use Gauss   
+ detection.                                                              
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length               0.76165E-02
+ Average contact pair depth                   0.58918E-02
+ Average target surface length                0.63060E-02
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                 0.14729E-02
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            CP =       5.094   TIME= 22:31:47
+ Min.  Initial gap 1.983717544E-04 was detected between contact element  
+ 18040 and target element 18460.                                         
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.807801643E-04 has been detected between contact   
+ element 17928 and target element 18393.                                 
+ ****************************************
+  
+
+ *** NOTE ***                            CP =       5.094   TIME= 22:31:47
+ Symmetric Deformable- deformable contact pair identified by real        
+ constant set 4 and contact element type 3 has been set up.  The         
+ companion pair has real constant set ID 3.  Both pairs should have the  
+ same behavior.                                                          
+ MAPDL will keep the current pair and deactivate its companion pair,     
+ resulting in asymmetric contact.                                        
+ Auto surface constraint is built
+ Distributed constraint is built
+ Contact algorithm: MPC based approach
+
+ *** NOTE ***                            CP =       5.094   TIME= 22:31:47
+ Contact related postprocess items (ETABLE, pressure ...) are not        
+ available.                                                              
+ Contact detection at: nodal point (normal to target surface)
+ *WARNING*: Smoothing on certain contact/target nodes (for example 47)   
+ may have an accuracy issue.  You may switch contact and target          
+ surfaces, or split the current pair into multiple pairs, or use Gauss   
+ detection.                                                              
+ MPC will be built internally to handle bonded contact.
+ Average contact surface length               0.65755E-02
+ Average contact pair depth                   0.46039E-02
+ Average target surface length                0.72609E-02
+ Default pinball region factor PINB           0.25000    
+ The resulting pinball region                 0.11510E-02
+ Default target edge extension factor TOLS     2.0000    
+ Initial penetration/gap is excluded.
+ Bonded contact (always) is defined.
+
+ *** NOTE ***                            CP =       5.094   TIME= 22:31:47
+ Min.  Initial gap 1.963168834E-04 was detected between contact element  
+ 18258 and target element 17882.                                         
+ Contact is detected due to initial settings.                            
+  
+ Max.  Geometric gap 4.848955771E-04 has been detected between contact   
+ element 18266 and target element 17918.                                 
+ ****************************************
+  
+  
+  
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     1
+   NUMBER OF SOLUTIONS TO BE EXPANDED. . . . . . .   ALL
+   ELEMENT RESULTS CALCULATION . . . . . . . . . .    ON
+   EXPAND BOTH REAL AND IMAGINARY SOLUTIONS. . . .   YES
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      EANG        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      RSOL        ALL               
+      CONT        ALL               
+
+
+ *** WARNING ***                         CP =       5.703   TIME= 22:31:47
+ Element nodal forces were not requested (OUTRES,NLOAD) during the modal 
+ solution.  Any subsequent reaction force output (e.g.  PRRSOL) will     
+ therefore be of type STATIC only.                                       
+
+
+ *** MAPDL BINARY FILE STATISTICS
+  BUFFER SIZE USED= 16384
+       65.625 MB WRITTEN ON RESULTS FILE: file0.rst
+
+ FINISH SOLUTION PROCESSING
+
+
+ ***** ROUTINE COMPLETED *****  CP =         7.031
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:31:48  DEC 01, 2025 CP=      7.047
+
+ test aileron--R_ponse harmonique (B5)                                         
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ *** NOTE ***                            CP =       7.047   TIME= 22:31:48
+ Reading results into the database (SET command) will update the current 
+ displacement and force boundary conditions in the database with the     
+ values from the results file for that load set.  Note that any          
+ subsequent solutions will use these values unless action is taken to    
+ either SAVE the current values or not overwrite them (/EXIT,NOSAVE).    
+
+ Set Encoding of XML File to:ISO-8859-1
+
+ Set Output of XML File to:
+     PARM,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,
+         ,     ,     ,     ,     ,     ,     ,
+
+ DATABASE WRITTEN ON FILE  parm.xml                                                                                                                                                                                                                                                            
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  CP =         7.047
+
+
+
+ PRINTOUT RESUMED BY /GOP
+
+ *GET  _WALLDONE  FROM  ACTI  ITEM=TIME WALL  VALUE=  22.5300000    
+
+ PARAMETER _PREPTIME =     0.000000000    
+
+ PARAMETER _SOLVTIME =     1474.000000    
+
+ PARAMETER _POSTTIME =     1.000000000    
+
+ PARAMETER _TOTALTIM =     1475.000000    
+
+ *GET  _DLBRATIO  FROM  ACTI  ITEM=SOLU DLBR  VALUE=  1.02634961    
+
+ *GET  _COMBTIME  FROM  ACTI  ITEM=SOLU COMB  VALUE= 0.621668700    
+
+ *GET  _SSMODE   FROM  ACTI  ITEM=SOLU SSMM  VALUE=  0.00000000    
+
+ *GET  _NDOFS    FROM  ACTI  ITEM=SOLU NDOF  VALUE=  0.00000000    
+
+ /FCLEAN COMMAND REMOVING ALL LOCAL FILES
+ --- Total number of nodes = 22189
+ --- Total number of elements = 12772
+ --- Element load balance ratio = 1.02634961
+ --- Time to combine distributed files = 0.6216687
+ --- Sparse memory mode = 0
+ --- Number of DOF = 0
+
+ EXIT MAPDL WITHOUT SAVING DATABASE
+
+
+ NUMBER OF WARNING MESSAGES ENCOUNTERED=          8
+ NUMBER OF ERROR   MESSAGES ENCOUNTERED=          0
+
++--------------------- M A P D L   S T A T I S T I C S ------------------------+
+
+Release: 2025 R2            Build: 25.2       Update: UP20250519   Platform: WINDOWS x64 
+Date Run: 12/01/2025   Time: 22:32     Process ID: 20488
+Operating System: Windows 11  (Build: 26100)
+
+Processor Model: AMD Ryzen 7 7700X 8-Core Processor
+
+Compiler: Intel(R) Fortran Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) C/C++ Compiler Classic Version 2021.9  (Build: 20230302)
+          AOCL-BLAS 5.0.1 Build 20250320
+
+Number of machines requested            :    1
+Total number of cores available         :   16
+Number of physical cores available      :    8
+Number of processes requested           :    4
+Number of threads per process requested :    1
+Total number of cores requested         :    4 (Distributed Memory Parallel)               
+MPI Type: INTELMPI
+MPI Version: Intel(R) MPI Library 2021.14 for Windows* OS
+
+
+GPU Acceleration: Not Requested
+
+Job Name: file0
+Input File: dummy.dat
+
+  Core                Machine Name   Working Directory
+ -----------------------------------------------------
+     0                 PC-AURELIEN   C:\Users\aurel\Downloads\test aileron\_ProjectScratch\Scr29E1
+     1                 PC-AURELIEN   C:\Users\aurel\Downloads\test aileron\_ProjectScratch\Scr29E1
+     2                 PC-AURELIEN   C:\Users\aurel\Downloads\test aileron\_ProjectScratch\Scr29E1
+     3                 PC-AURELIEN   C:\Users\aurel\Downloads\test aileron\_ProjectScratch\Scr29E1
+ 
+Latency time from master to core     1 =    2.228 microseconds
+Latency time from master to core     2 =    2.216 microseconds
+Latency time from master to core     3 =    2.387 microseconds
+ 
+Communication speed from master to core     1 = 21574.39 MB/sec
+Communication speed from master to core     2 = 23807.40 MB/sec
+Communication speed from master to core     3 = 23263.93 MB/sec
+
+Total CPU time for main thread                    :        3.3 seconds
+Total CPU time summed for all threads             :        7.8 seconds
+
+Elapsed time spent obtaining a license            :        0.5 seconds
+Elapsed time spent pre-processing model (/PREP7)  :        0.0 seconds
+Elapsed time spent solution - preprocessing       :        0.5 seconds
+Elapsed time spent computing solution             :        1.5 seconds
+Elapsed time spent solution - postprocessing      :        0.6 seconds
+Elapsed time spent post-processing model (/POST1) :        0.0 seconds
+ 
+
+Sum of disk space used on all processes           :      525.2 MB
+
+Sum of memory used on all processes               :      280.0 MB
+Sum of memory allocated on all processes          :     2880.0 MB
+Physical memory available                         :         31 GB
+Total amount of I/O written to disk               :        0.6 GB
+Total amount of I/O read from disk                :        1.8 GB
+
++------------------ E N D   M A P D L   S T A T I S T I C S -------------------+
+
+
+ *-----------------------------------------------------------------------------*
+ |                                                                             |
+ |                               RUN COMPLETED                                 |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Ansys MAPDL 2025 R2         Build 25.2         UP20250519    WINDOWS x64   |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Database Requested(-db)     1024 MB     Scratch Memory Requested   1024 MB |
+ |  Max Database Used(Master)     16 MB     Max Scratch Used(Master)     74 MB |
+ |  Max Database Used(Workers)     1 MB     Max Scratch Used(Workers)    72 MB |
+ |  Sum Database Used(All)        19 MB     Sum Scratch Used(All)       261 MB |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |        CP Time      (sec) =          7.766       Time  =  22:32:03          |
+ |        Elapsed Time (sec) =         19.000       Date  =  12/01/2025        |
+ |                                                                             |
+ *-----------------------------------------------------------------------------*

@@ -1,0 +1,17 @@
+# Fichiers temporaires ANSYS (Lourds et inutiles)
+*.lock
+*.err
+*.log
+*.esav
+*.full
+*.mntr
+*.db
+*.mode
+*.ldhi
+*.stat
+*.bat
+_ProjectScratch/
+*.backup
+
+# Fichiers temporaires Windows
+Thumbs.db
